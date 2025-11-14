@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <form name="myForm" onsubmit="validateform()">
+      Name: <input type="text" name="fname" />
+      <input type="submit" value="Submit" />
+      <p id="message"></p>
+    </form>
+
+    <script>
+      function validateform() {
+        var x = document.forms["myForm"]["fname"].value;
+
+        if (x == "") {
+          alert("Name Must be filled");
+          return false;
+        }
+      }
+    </script>
+  </body>
+</html>
